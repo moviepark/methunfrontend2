@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoteSphere — Register</title>
+  <link rel="stylesheet" href="register.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="../home/home.html" class="brand">Vote<span>Sphere</span></a>
+  <div class="nav-links">
+    <a href="../home/home.html">Home</a>
+    <a href="../about/about.html">About Us</a>
+    <a href="../db/db.html">Dashboard</a>
+    <a href="../login/login.html">Login</a>
+  </div>
+</nav>
+<main class="auth-wrap">
+  <section class="auth-card">
+    <h1>Create Account</h1>
+    <p class="sub">Register an account for VoteSphere. Campaign Director is treated as the admin role.</p>
+    <form id="registerForm">
+      <div class="grid2">
+        <div><label>Full Name</label><input type="text" id="fullName" placeholder="Aswin Kannan" autocomplete="name" required /></div>
+        <div><label>Email</label><input type="email" id="email" placeholder="aswin@votesphere.org" autocomplete="email" required /></div>
+      </div>
+      <div class="grid2">
+        <div><label>Password</label><input type="password" id="password" placeholder="Minimum 6 characters" autocomplete="new-password" required /></div>
+        <div><label>Confirm Password</label><input type="password" id="confirmPassword" placeholder="Repeat password" autocomplete="new-password" required /></div>
+      </div>
+      <div class="grid2">
+        <div><label>Phone Number</label><input type="text" id="phoneNumber" placeholder="9876543210" required /></div>
+        <div><label>Role</label><select id="domainRole" required>
+          <option value="CAMPAIGN_DIRECTOR">Campaign Director - Admin</option>
+          <option value="FIELD_ORGANIZER">Field Organizer</option>
+          <option value="OUTREACH_VOLUNTEER">Outreach Volunteer</option>
+        </select></div>
+      </div>
+      <button type="submit" class="btn-primary" id="submitBtn">Register</button>
+    </form>
+    <div id="formMsg" class="msg"></div>
+    <p class="hint">Backend: https://methunbackend.onrender.com</p>
+    <p class="alt">Already registered? <a href="../login/login.html">Login here</a></p>
+  </section>
+</main>
+<script src="register.js"></script>
+</body>
+</html>

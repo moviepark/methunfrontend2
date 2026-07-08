@@ -1,0 +1,12 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Arial,sans-serif}
+:root{--bg:#020617;--card:#0f172a;--border:#334155;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--accent2:#7c3aed;--danger:#ef4444;--green:#22c55e}
+body{background:radial-gradient(circle at top,rgba(56,189,248,.14),transparent 36%),var(--bg);color:var(--text);min-height:100vh}
+a{text-decoration:none;color:inherit}.navbar{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:rgba(15,23,42,.86);border-bottom:1px solid var(--border)}
+.brand{font-size:24px;font-weight:900}.brand span{color:var(--accent)}.nav-links{display:flex;gap:22px;align-items:center}.nav-links a{color:var(--muted);font-weight:600;font-size:14px}.nav-links a:hover{color:var(--accent)}
+.auth-wrap{min-height:calc(100vh - 76px);display:grid;place-items:center;padding:55px 20px}.auth-card{width:100%;max-width:540px;background:rgba(15,23,42,.94);border:1px solid var(--border);border-radius:24px;padding:38px;box-shadow:0 22px 70px rgba(0,0,0,.25)}
+.auth-card h1{font-size:30px;margin-bottom:8px;letter-spacing:-.5px}.sub{color:var(--muted);line-height:1.6;margin-bottom:26px;font-size:14px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;margin:14px 0 6px;color:var(--muted);font-size:13px;font-weight:700}input,select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--border);background:#020617;color:var(--text);outline:none;font-size:14px}
+input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(56,189,248,.1)}.btn-primary{width:100%;margin-top:26px;border:0;border-radius:12px;padding:14px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:900;font-size:15px;cursor:pointer}
+.btn-primary:hover{opacity:.93}.btn-primary:disabled{opacity:.55;cursor:not-allowed}.msg{min-height:22px;margin-top:16px;text-align:center;font-size:14px;line-height:1.5}.msg.error{color:var(--danger)}.msg.success{color:var(--green)}
+.alt{text-align:center;color:var(--muted);font-size:14px;margin-top:20px}.alt a{color:var(--accent);font-weight:800}.hint{margin-top:12px;color:var(--muted);font-size:12px;line-height:1.5;text-align:center}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}.nav-links{display:none}.auth-card{padding:28px}}

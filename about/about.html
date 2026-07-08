@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoteSphere — About Us</title>
+  <link rel="stylesheet" href="about.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="../home/home.html" class="brand">Vote<span>Sphere</span></a>
+  <div class="nav-links">
+    <a href="../home/home.html">Home</a>
+    <a href="about.html" class="active">About Us</a>
+    <a href="../db/db.html">Dashboard</a>
+    <a href="../login/login.html" id="loginLink">Login</a>
+    <a href="../register/index.html" class="btn-nav" id="registerLink">Register</a>
+  </div>
+</nav>
+
+<header class="page-header">
+  <p class="eyebrow">About the platform</p>
+  <h1>VoteSphere keeps campaign teams organized and accountable.</h1>
+  <p>It connects your frontend to a Spring Boot + JWT backend and gives each team member the right workspace for their role.</p>
+</header>
+
+<main class="content">
+  <section class="card">
+    <h2>Mission</h2>
+    <p>VoteSphere helps campaign directors, field organizers and outreach volunteers handle daily database work: creating events, managing voters, assigning shifts and logging interactions.</p>
+  </section>
+  <section class="card">
+    <h2>Admin Role</h2>
+    <p><strong>CAMPAIGN_DIRECTOR</strong> is treated as the admin role in this frontend and gets all dashboard operations enabled. The backend remains the final authority for security.</p>
+  </section>
+  <section class="role-grid">
+    <article><h3>Campaign Director</h3><p>Full access to create, fetch and delete across all four modules.</p></article>
+    <article><h3>Field Organizer</h3><p>Works with campaign operations and field records based on backend permission.</p></article>
+    <article><h3>Outreach Volunteer</h3><p>Uses the platform for shift reservation and voter interaction logging.</p></article>
+  </section>
+  <section class="card">
+    <h2>Modules</h2>
+    <ul><li>Outreach Events</li><li>Voter Profiles</li><li>Volunteer Shifts</li><li>Voter Interactions</li></ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 VoteSphere. All rights reserved.</p>
+  <div><a href="../home/home.html">Home</a><a href="../login/login.html">Login</a><a href="../db/db.html">Dashboard</a></div>
+</footer>
+
+<script src="about.js"></script>
+</body>
+</html>

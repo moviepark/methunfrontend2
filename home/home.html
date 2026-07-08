@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoteSphere — Home</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="home.html" class="brand">Vote<span>Sphere</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="home.html" class="active">Home</a>
+    <a href="../about/about.html">About Us</a>
+    <a href="../db/db.html">Dashboard</a>
+    <a href="../login/login.html" id="loginLink">Login</a>
+    <a href="../register/index.html" class="btn-nav" id="registerLink">Register</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Campaign operations platform</p>
+    <h1>Manage outreach, voters, shifts and interactions from one secure dashboard.</h1>
+    <p class="hero-sub">
+      VoteSphere connects your Spring Boot backend with a clean role-aware frontend built for fast campaign data entry and review.
+    </p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="../register/index.html">Create Account</a>
+      <a class="btn-secondary" href="../db/db.html">Open Dashboard</a>
+    </div>
+  </div>
+</header>
+
+<section class="metrics">
+  <div class="metric-card"><h2>4</h2><p>Database modules</p></div>
+  <div class="metric-card"><h2>3</h2><p>Campaign roles</p></div>
+  <div class="metric-card"><h2>JWT</h2><p>Protected API access</p></div>
+  <div class="metric-card"><h2>Live</h2><p>Render backend connection</p></div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <p class="eyebrow">Core modules</p>
+    <h2>Everything needed for field operations</h2>
+  </div>
+  <div class="feature-grid">
+    <article class="feature-card"><span>🗓️</span><h3>Outreach Events</h3><p>Create and manage rallies, door-to-door events, phone banking and community meets.</p></article>
+    <article class="feature-card"><span>🧑‍🤝‍🧑</span><h3>Voter Profiles</h3><p>Store voter names, district, contact details, support score and engagement status.</p></article>
+    <article class="feature-card"><span>🕒</span><h3>Volunteer Shifts</h3><p>Create event-linked shifts and reserve them for outreach volunteers.</p></article>
+    <article class="feature-card"><span>💬</span><h3>Interactions</h3><p>Log calls, SMS, emails and door visits with sentiment and issue tags.</p></article>
+  </div>
+</section>
+
+<section class="roles">
+  <div class="role-card admin"><h3>Campaign Director</h3><p>Admin role with full privileges in the frontend dashboard.</p></div>
+  <div class="role-card"><h3>Field Organizer</h3><p>Designed for creating and reviewing field records.</p></div>
+  <div class="role-card"><h3>Outreach Volunteer</h3><p>Designed for reserving shifts and logging voter interactions.</p></div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 VoteSphere. All rights reserved.</p>
+  <div>
+    <a href="../about/about.html">About</a>
+    <a href="../login/login.html">Login</a>
+    <a href="../db/db.html">Dashboard</a>
+  </div>
+</footer>
+
+<script src="home.js"></script>
+</body>
+</html>

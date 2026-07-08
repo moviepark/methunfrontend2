@@ -1,0 +1,12 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Arial,sans-serif}
+:root{--bg:#020617;--card:#0f172a;--border:#334155;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--accent2:#7c3aed}
+body{background:var(--bg);color:var(--text)}a{text-decoration:none;color:inherit}
+.navbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:rgba(15,23,42,.88);border-bottom:1px solid var(--border)}
+.brand{font-size:25px;font-weight:900}.brand span{color:var(--accent)}.nav-links{display:flex;gap:24px;align-items:center}.nav-links a{color:var(--muted);font-weight:600;font-size:14px}.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+.btn-nav{background:linear-gradient(135deg,var(--accent),var(--accent2));color:white!important;padding:10px 18px;border-radius:999px}
+.page-header{text-align:center;padding:85px 7% 45px;background:radial-gradient(circle at top,rgba(56,189,248,.16),transparent 40%)}.eyebrow{color:var(--accent);font-weight:900;text-transform:uppercase;letter-spacing:.14em;font-size:12px;margin-bottom:14px}
+.page-header h1{font-size:clamp(32px,5vw,54px);max-width:900px;margin:0 auto 18px;line-height:1.1}.page-header p{max-width:740px;margin:0 auto;color:var(--muted);line-height:1.7;font-size:17px}
+.content{max-width:1000px;margin:0 auto;padding:25px 7% 90px;display:grid;gap:22px}.card,.role-grid article{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:30px}.card h2{color:var(--accent);margin-bottom:12px}.card p,.role-grid p,.card li{color:var(--muted);line-height:1.7}.card ul{padding-left:22px}
+.role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.role-grid h3{color:var(--accent);margin-bottom:10px}.role-grid article:first-child{border-color:var(--accent)}
+.footer{border-top:1px solid var(--border);padding:28px 7%;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted)}.footer a{margin-left:16px}.footer a:hover{color:var(--accent)}
+@media(max-width:760px){.nav-links{display:none}.role-grid{grid-template-columns:1fr}}
